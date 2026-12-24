@@ -2,10 +2,9 @@
 
 # 🐂 Indian Alpha 🐻
 
-### An AI research floor that hunts the *entire* Indian market for trades — before you even ask.
+### Research prototype for the Indian equity market
 
-**Not a chatbot. Not a screener. Not an autopilot broker.**
-An agentic, market-wide opportunity-discovery and quant decision-support engine for NSE/BSE.
+Indian Alpha explores how software can find market opportunities, analyze evidence, assess risk and compare potential trades across the NSE and BSE. It is intended for research and paper evaluation, not live trading or personalized investment recommendations.
 
 `DISCOVER → RESEARCH → DEBATE → QUANTIFY → RISK-CHECK → RANK → RECOMMEND → OBSERVE → LEARN`
 
